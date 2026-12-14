@@ -219,7 +219,7 @@ def chart(data):
     ax.set_xlabel("Questions answered correctly, with 95% interval over tasks", color=muted)
     fig.suptitle("Test tasks under injected faults (30% of agent calls)", x=0.02, ha="left", fontsize=13)
     fig.legend(*ax.get_legend_handles_labels(), frameon=False, ncols=2, loc="upper left", bbox_to_anchor=(0.01, 0.94), fontsize=9)
-    fig.tight_layout(rect=(0, 0, 1, 0.86))
+    fig.tight_layout(rect=(0, 0, 1, 0.9))
     fig.savefig(ROOT / "docs" / "img" / "faults.png", dpi=170, facecolor="white", metadata={"Software": None})
     plt.close(fig)
 
